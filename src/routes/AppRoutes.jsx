@@ -12,10 +12,10 @@ import AdminLayout from "../layouts/AdminLayout";
 import Dashboard from "../pages/admin/Dashboard";
 import Students from "../pages/admin/Students";
 import StudentProfile from "../pages/admin/StudentProfile";
-import Departments from "../pages/admin/Departments";
-import Courses from "../pages/admin/Courses";
-import Faculty from "../pages/admin/Faculty";
-import Fees from "../pages/admin/Fees";
+// import Departments from "../pages/admin/Departments";
+// import Courses from "../pages/admin/Courses";
+// import Faculty from "../pages/admin/Faculty";
+// import Fees from "../pages/admin/Fees";
 
 export default function AppRoutes() {
     return (
@@ -33,10 +33,10 @@ export default function AppRoutes() {
         <Route path="dashboard" element={<Dashboard />} />
         <Route path="students" element={<Students />} />
         <Route path="students/:id" element={<StudentProfile />} />
-        <Route path="departments" element={<Departments />} />
+        {/* <Route path="departments" element={<Departments />} />
         <Route path="courses" element={<Courses />} />
         <Route path="faculty" element={<Faculty />} />
-        <Route path="fees" element={<Fees />} />
+        <Route path="fees" element={<Fees />} /> */}
         
       </Route>
 
