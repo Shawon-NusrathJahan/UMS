@@ -1,9 +1,9 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import LandingPage from "../pages/public/LandingPage";
-import LoginPage from "../pages/public/LoginPage";
-import RegisterPage from "../pages/public/RegisterPage";
-import ForgotPasswordPage from "../pages/public/ForgotPasswordPage";
+import LandingPage from "../pages/forpublic/LandingPage";
+import LoginPage from "../pages/forpublic/LoginPage";
+import RegisterPage from "../pages/forpublic/RegisterPage";
+import ForgotPasswordPage from "../pages/forpublic/ForgotPasswordPage";
 
 import FacultyLayout from "../layouts/FacultyLayout";
 import FacultyDashboard from "../pages/faculty/FacultyDashboard";
