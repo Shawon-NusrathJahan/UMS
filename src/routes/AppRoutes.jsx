@@ -27,6 +27,7 @@ export default function AppRoutes() {
             <Route path="/forgot-password" element={<ForgotPasswordPage />} />
 
       <Route path="/faculty" element={<FacultyDashboard />} />
+      <Route path="/facultyLayout" element={<FacultyLayout />} />
 
        <Route path="/admin" element={<AdminLayout />}>
         <Route path="dashboard" element={<Dashboard />} />
