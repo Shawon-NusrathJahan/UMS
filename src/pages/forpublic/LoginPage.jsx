@@ -1,10 +1,13 @@
-// src/pages/public/LoginPage.jsx
+// src/pages/forpublic/LoginPage.jsx
 import AuthLayout from "../../layouts/AuthLayout";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 
 export default function LoginPage() {
+  const params = new URLSearchParams(useLocation().search);
+  const role = params.get("role"); // "admin" | "faculty" | "student"
+
   return (
-    <AuthLayout title="Login to Your Account">
+    <AuthLayout title={role ? `${role.toUpperCase()} Login` : "Login to Your Account"}>
       <form className="space-y-4">
         <div>
           <label className="block text-sm font-medium text-gray-700">
@@ -28,7 +31,10 @@ export default function LoginPage() {
           />
         </div>
 
-        <button type="submit" className="btn w-full bg-red-700 hover:bg-red-800 text-white">
+        <button
+          type="submit"
+          className="btn w-full bg-red-700 hover:bg-red-800 text-white"
+        >
           Login
         </button>
       </form>

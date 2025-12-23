@@ -1,7 +1,7 @@
 import { useParams } from "react-router-dom";
 import { useState } from "react";
 
-export default function StudentProfile() {
+export default function StudentDetail() {
   const { id } = useParams();
   const [tab, setTab] = useState("info");
 

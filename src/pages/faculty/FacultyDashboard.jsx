@@ -108,11 +108,21 @@ export default function FacultyDashboard() {
               Faculty Details
             </h1>
             <ul className="text-lg text-black">
-              <li>Name: <b>Fairuj Rahman</b></li>
-              <li>Designation: <b>Assistant Professor</b></li>
-              <li>Department: <b>CSE</b></li>
-              <li>Faculty ID: <b>101110101</b></li>
-              <li>Joining Date: <b>January 1, 2000</b></li>
+              <li>
+                Name: <b>Fairuj Rahman</b>
+              </li>
+              <li>
+                Designation: <b>Assistant Professor</b>
+              </li>
+              <li>
+                Department: <b>CSE</b>
+              </li>
+              <li>
+                Faculty ID: <b>101110101</b>
+              </li>
+              <li>
+                Joining Date: <b>January 1, 2000</b>
+              </li>
             </ul>
           </div>
         </div>
@@ -121,7 +131,11 @@ export default function FacultyDashboard() {
         <div className="mt-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           <StatCard icon={<BookOpen />} title="Assigned Courses" value="4" />
           <StatCard icon={<Users />} title="Total Students" value="120" />
-          <StatCard icon={<ClipboardCheck />} title="Pending Grades" value="6" />
+          <StatCard
+            icon={<ClipboardCheck />}
+            title="Pending Grades"
+            value="6"
+          />
           <StatCard
             icon={<Calendar />}
             title="Upcoming Classes"
@@ -135,11 +149,11 @@ export default function FacultyDashboard() {
             <div className="card-body">
               <div className="flex justify-between">
                 <h2 className="text-2xl font-bold text-red-950 mb-4">
-                My Courses (Quick View)
-              </h2>
-              <a href="#" class="text-sm text-[#ED6045] hover:underline">
-          View all
-        </a>
+                  My Courses (Quick View)
+                </h2>
+                <a href="#" class="text-sm text-[#ED6045] hover:underline">
+                  View all
+                </a>
               </div>
 
               <table className="table">
@@ -151,9 +165,21 @@ export default function FacultyDashboard() {
                   </tr>
                 </thead>
                 <tbody className="text-[#ED6045]">
-                  <tr><td>CSE 2421</td><td>Algorithms</td><td>3.0</td></tr>
-                  <tr><td>CSE 2423</td><td>DBMS</td><td>3.0</td></tr>
-                  <tr><td>CSE 2427</td><td>TOC</td><td>3.0</td></tr>
+                  <tr>
+                    <td>CSE 2421</td>
+                    <td>Algorithms</td>
+                    <td>3.0</td>
+                  </tr>
+                  <tr>
+                    <td>CSE 2423</td>
+                    <td>DBMS</td>
+                    <td>3.0</td>
+                  </tr>
+                  <tr>
+                    <td>CSE 2427</td>
+                    <td>TOC</td>
+                    <td>3.0</td>
+                  </tr>
                 </tbody>
               </table>
             </div>
@@ -166,9 +192,9 @@ export default function FacultyDashboard() {
               </h2>
               <canvas ref={canvasRef} height="200" />
               <a href="#" class="text-sm text-[#ED6045] hover:underline">
-          Go to Grade Entry
-        </a>            
-              </div>
+                Go to Grade Entry
+              </a>
+            </div>
           </div>
         </section>
       </main>

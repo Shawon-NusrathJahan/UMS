@@ -52,9 +52,7 @@ export default function Students() {
                 <td>
                   <span
                     className={`badge ${
-                      s.status === "Active"
-                        ? "badge-success"
-                        : "badge-error"
+                      s.status === "Active" ? "badge-success" : "badge-error"
                     }`}
                   >
                     {s.status}

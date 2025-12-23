@@ -63,7 +63,10 @@ export default function RegisterPage() {
           />
         </div>
 
-        <button type="submit" className="btn w-full bg-red-700 hover:bg-red-800 text-white">
+        <button
+          type="submit"
+          className="btn w-full bg-red-700 hover:bg-red-800 text-white"
+        >
           Register
         </button>
       </form>
