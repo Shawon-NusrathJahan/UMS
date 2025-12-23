@@ -7,7 +7,7 @@ export default function Navbar() {
   const { user } = useContext(AuthContext);
 
   return (
-    <div className="navbar max-w-7xl mx-auto px-6 bg-[#FFF8F0]">
+    <div className="navbar mx-2xl px-6 sm:px-8 lg:px-12 bg-white">
       {/* Left: Logo */}
       <div className="flex-1">
         <Link to="/" className="cursor-pointer">

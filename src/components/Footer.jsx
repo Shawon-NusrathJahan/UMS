@@ -4,8 +4,8 @@ export default function Footer() {
   return (
     <>
       {/* Contact Section */}
-      <section className="min-h-fit flex items-center bg-[#43040C] text-white p-6 sm:p-8 lg:p-12">
-        <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 w-full">
+      <section className="min-h-fit flex items-center bg-[#43040C] text-white mx-2xl px-6 sm:px-8 lg:px-12">
+        <div className="mx-2xl grid md:grid-cols-2 gap-12 w-full">
           <div>
             <h2 className="text-3xl font-bold">Watch what a day in our college looks like</h2>
             <div className="flex flex-col items-end gap-2">
@@ -51,7 +51,7 @@ export default function Footer() {
         </div>
       </section>
 
-      <footer className="bg-gray-100 text-gray-700 py-6 text-center text-sm">
+      <footer className="bg-[#43040C] text-gray-100 mx-2xl p-6 sm:p-8 lg:p-12 text-center text-sm">
         University Management System © 2025
       </footer>
     </>

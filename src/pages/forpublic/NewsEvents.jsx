@@ -40,7 +40,7 @@ const events = [
 
 export default function NewsEvents() {
   return (
-    <section className="min-h-screen my-6 px-6 sm:px-12 lg:px-24 bg-[#FFF8F0]">
+    <section className="min-h-screen p-6 sm:p-8 lg:p-12 bg-[#FFF8F0]">
       <div className="max-w-7xl mx-auto w-full space-y-10">
         {/* TOP: Heading + Button (full width) */}
         <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">

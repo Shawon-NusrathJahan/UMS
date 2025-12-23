@@ -15,11 +15,11 @@ export default function LandingPage() {
       <Navbar />
 
       {/* Main Content Wrapper */}
-      <div className="flex flex-col gap-24 my-12 mx-auto max-w-7xl px-6 sm:px-12 lg:px-16">
+      <div className="flex flex-col mx-2xl px-2 sm:px-4 lg:px-6">
 
         {/* Hero Section */}
         <section
-          className="relative min-h-screen bg-cover bg-center flex items-center"
+          className="relative min-h-screen bg-cover bg-center flex items-center px-6 sm:px-8 lg:px-12"
           style={{ backgroundImage: `url(${heroImage})` }}
         >
           <div className="absolute inset-0 bg-gradient-to-r from-black/70 to-black/40"></div>
@@ -56,7 +56,7 @@ export default function LandingPage() {
         </section>
 
         {/* Mission / About Section */}
-        <section className="flex flex-col lg:flex-row items-center gap-16">
+        <section className="flex flex-col lg:flex-row items-center gap-16 p-6 sm:p-8 lg:p-12 bg-[#FFF8F0]">
           <div className="relative w-full lg:w-1/2 flex justify-center">
             <img
               src={studentImage}
@@ -92,7 +92,7 @@ export default function LandingPage() {
         </section>
 
         {/* Programs Section */}
-        <section className="flex flex-col gap-6 bg-[#43040C] text-white p-8 rounded-lg">
+        <section className="flex flex-col gap-6 bg-[#43040C] text-white p-6 sm:p-8 lg:p-12 rounded-lg">
           <div className="flex flex-col md:flex-row justify-between mb-12 gap-6">
             <h2 className="text-3xl font-bold">We have the best-in-class programs</h2>
             <p className="text-xs text-gray-300 max-w-sm text-justify">
@@ -116,7 +116,7 @@ export default function LandingPage() {
         </section>
 
         {/* Facilities Section */}
-        <section className="flex flex-col items-center text-center gap-10">
+        <section className="flex flex-col items-center text-center gap-10 p-6 sm:p-8 lg:p-12 bg-[#FFF8F0]">
           <h2 className="text-3xl font-bold mb-4">We help every student stand out from the rest</h2>
           <p className="text-sm text-gray-500 max-w-xl">
             Lorem ipsum dolor sit amet, consectetur adipiscing elit.
